@@ -5,6 +5,10 @@ _**Build with MFC, on visual studio 2017**_
 DEBUG: https://www.dropbox.com/s/78pb6sd7gxj03rn/debug.zip?dl=1
 <br>RELEASE: https://www.dropbox.com/s/18ge12w6alyeqli/release.zip?dl=1
 
-CodePage article
+_**CodePage article**_
 
-_**https://www.codeproject.com/Articles/1105945/Embedding-a-Chromium-Browser-in-an-MFC-Application**_
+https://www.codeproject.com/Articles/1105945/Embedding-a-Chromium-Browser-in-an-MFC-Application
+
+_**CEF Automated builds:**_
+
+http://opensource.spotify.com/cefbuilds/index.html
